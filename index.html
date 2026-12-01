@@ -1,16 +1,14 @@
 <!DOCTYPE html>
-<!DOCTYPE html>
-
 <html lang="en">
 <head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="Blindside — a Nigerian film and awareness movement exploring fraud, trust and deception." name="description"/>
-<title>BLINDSIDE — A Film &amp; Awareness Movement</title>
-<link href="https://fonts.googleapis.com" rel="preconnect"/>
-<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
-<style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Blindside — a Nigerian film and awareness movement exploring fraud, trust and deception.">
+  <title>BLINDSIDE — A Film & Awareness Movement</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
     :root {
       --cream:#f7f5ef; --paper:#fffefa; --ink:#211912; --brown:#211811;
       --muted:#77716a; --gold:#e9ad4d; --gold-light:#f2dfb8; --line:#e8e3d9;
@@ -175,257 +173,193 @@
     }
     @media(max-width:430px){.nav-actions .btn{padding:9px 11px;font-size:9px}.nav-logo{font-size:17px}.hero h1{font-size:42px}.stats-grid{gap:18px}.stat strong{font-size:31px}.footer-main{grid-template-columns:1fr 1fr}.footer-main h2{font-size:28px}.donate-panel,.request-form{padding:19px}.request-bottom{align-items:flex-start;flex-direction:column}}
   </style>
-<style>
-/* Blindside — Figma-aligned refinement */
-:root{--paper:#fff;--ink:#1d1712;--brown:#211811;--gold:#f0b34f;--line:#e9e5dd;--max:1120px}
-body{font-family:"DM Sans",Arial,sans-serif;background:#fff;color:var(--ink);font-size:13px}
-.container{width:min(100% - 72px,var(--max))}
-.section{padding:78px 0}
-.section-title{font-size:clamp(25px,3vw,36px);line-height:1.08;letter-spacing:-.045em}
-.nav{height:76px}.nav-logo{font-size:19px;letter-spacing:.2em}.nav a{font-size:10px}
-.hero{height:min(760px,94vh);min-height:610px}
-.hero-image{object-position:center 34%;filter:brightness(.52) sepia(.2)}
-.hero:after{background:linear-gradient(180deg,rgba(18,13,9,.28),rgba(18,13,9,.04) 42%,rgba(18,12,8,.78))}
-.hero-content{padding-bottom:54px;grid-template-columns:1fr .78fr;gap:55px}
-.hero h1{font-size:clamp(38px,4.6vw,58px);max-width:550px}
-.hero-side{font-size:11px;max-width:320px}
-.hero-kicker{font-size:8px;padding:7px 12px}
-.btn{font-size:10px;padding:11px 17px}
-.play-trailer{top:auto;bottom:155px;left:max(36px,calc((100% - var(--max))/2));font-size:9px}
-.stats{padding:75px 0 0}.stats-top{margin-bottom:28px}.stats-grid{gap:24px}
-.stat strong{font-size:31px}.stat h3{font-size:11px}.stat p{font-size:9px;line-height:1.5}
-.poster-wide{height:390px;margin-top:48px;object-position:center 38%}
-.film-details{padding-top:42px;gap:70px}
-.detail-row{font-size:10px;padding:10px 0;grid-template-columns:105px 1fr}
-.film-description p{font-size:10px;line-height:1.65}
-.movement{padding:78px 0}.movement-head{margin-bottom:48px}
-.movement-head p{font-size:10px}.movement-grid{gap:48px}
-.movement-item .symbol{font-size:18px;margin-bottom:12px}
-.movement-item h3{font-size:12px}.movement-item p{font-size:9px;line-height:1.6}
-.reach-grid{gap:65px}.map-card{min-height:390px;background:#fff}
-.map-card img{max-height:390px;object-fit:contain}
-.reach-copy p{font-size:10px;line-height:1.65}
-.lagos-card{padding:22px 25px;margin:20px 0}.lagos-card h3{font-size:19px}
-.planned-list li{font-size:10px;padding:9px 0}
-.next-list{margin-top:30px}.next-row{grid-template-columns:160px 1fr 160px;gap:25px;padding:18px 0}
-.next-row h3{font-size:10px}.next-row p{font-size:9px;line-height:1.55}
-.next-row .btn{font-size:8px;padding:9px 13px}
-.request{background:#fff}.request-grid{gap:55px}
-.request-form{padding:24px;gap:0 15px}.request-form .field{margin-bottom:13px}
-.request-bottom p{font-size:8px}
-.donate{padding:78px 0}.donate-grid{gap:65px}
-.donate .section-title,.request .section-title{font-size:32px}
-.donate .lead,.request .lead{font-size:10px;line-height:1.7}
-.donate-tabs{gap:5px;margin-top:22px}
-.donate-tab{padding:10px 13px;font-size:9px}.donate-tab strong{font-size:10px}
-.donate-panel{padding:23px}.donate-panel h3{font-size:13px}
-.amounts{gap:6px}.amount{font-size:9px;padding:9px 4px}
-.field{margin:13px 0}.field label{font-size:8px}
-.field input,.field select,.field textarea{font-size:10px;padding:11px 14px}
-.partners{padding:70px 0}.partners h2{font-size:29px}
-.partners p{font-size:10px;line-height:1.65}
-.partner-table th,.partner-table td{font-size:9px;padding:12px 7px}
-.partner-table th{font-size:7px}
-.updates{background:#fff}.updates-grid{gap:18px}
-.update-card img{height:150px}.update-card .eyebrow{font-size:7px}
-.update-card h3{font-size:12px}.update-card p{font-size:9px;line-height:1.5}
-footer{padding:65px 0 28px}
-.footer-main{grid-template-columns:1.35fr .9fr .65fr .75fr;gap:35px}
-.footer-main h2{font-size:34px}.footer-logo{font-size:17px}
-.footer-main p,.footer-col a{font-size:9px}.footer-col h4{font-size:7px}
-.copyright{font-size:8px;margin-top:42px}
-.back-top{width:38px;height:38px;right:28px;bottom:26px;font-size:16px}
-@media(max-width:800px){
- .container{width:calc(100% - 38px)}.hero{min-height:720px;height:auto}
- .hero-content{grid-template-columns:1fr;gap:20px;padding-bottom:45px}
- .play-trailer{left:19px;bottom:250px}
- .film-details,.reach-grid,.donate-grid,.request-grid,.partners-grid{gap:30px}
- .poster-wide{height:290px}.movement-grid{gap:28px}
- .next-row{grid-template-columns:1fr;gap:7px}.next-row .btn{justify-self:start}
- .footer-main{grid-template-columns:1fr 1fr}.footer-main>div:first-child{grid-column:1/-1}
-}
-@media(max-width:430px){
- .section{padding:60px 0}.hero h1{font-size:40px}
- .stats-grid{gap:17px}.poster-wide{height:230px}
- .film-details{gap:25px}.detail-row{grid-template-columns:90px 1fr}
- .donate-panel,.request-form{padding:17px}
- .footer-main{gap:25px}.footer-main h2{font-size:29px}
-}
-</style></head>
+</head>
 <body>
-<header class="site-header">
-<nav aria-label="Main navigation" class="nav container">
-<button aria-label="Toggle menu" class="menu-toggle" id="menuToggle">☰</button>
-<div class="nav-links" id="navLinks">
-<a href="#film">Explore The Film</a><a href="#reach">Our Reach</a>
-</div>
-<a class="nav-logo" href="#home">BLINDSIDE</a>
-<div class="nav-actions"><a href="#donate">Support Us</a><a class="btn btn-light" href="#request">Request a screening</a></div>
-</nav>
-</header>
-<main>
-<section class="hero" id="home">
-<!-- Replace assets/blindside-poster.jpg with the original Figma hero/poster image. -->
-<img alt="Blindside film poster featuring the principal cast" class="hero-image" onerror="this.style.display='none'" src="assets/blindside-poster.jpg"/>
-<button class="play-trailer" id="trailerButton"><span class="play-dot">▶</span>Play Trailer</button>
-<div class="container hero-content">
-<div>
-<span class="hero-kicker">In private screenings · Not yet publicly released</span>
-<h1>Fraud is more than a crime. It’s a <span>human story.</span></h1>
-<div class="hero-actions"><a class="btn btn-light" href="#request">Request a screening</a><a class="btn btn-gold" href="#film">Explore the film <span>→</span></a></div>
-</div>
-<div class="hero-side">
-<p>Blindside is a 125-minute Nigerian psychological drama exploring fraud, trust, and the psychology of deception. Beyond the screen, it is building an awareness movement focused on education, prevention, and changing how we understand fraud.</p>
-</div>
-</div>
-</section>
-<section class="stats" id="impact">
-<div class="container">
-<div class="stats-top"><div><span class="eyebrow">Our impact</span><h2 class="section-title">Small rooms. Real conversations.</h2></div><span class="eyebrow">Figures as of October 2026</span></div>
-<div class="stats-grid">
-<div class="stat"><strong>7+</strong><h3>Screenings held</h3><p>Private and community screenings in Nigeria and the United Kingdom.</p></div>
-<div class="stat"><strong>10k</strong><h3>People reached through screenings and media</h3><p>Approximate. Includes screenings, publications, radio and television collaborations.</p></div>
-<div class="stat"><strong>4</strong><h3>Cities reached in Nigeria</h3><p>Abuja · Jos · Lagos · Ibadan</p></div>
-<div class="stat"><strong>50+</strong><h3>Organisations engaged</h3><p>Organisations engaged or reached through screenings and outreach.</p></div>
-</div>
-<img alt="Blindside official film poster" class="poster-wide" onerror="this.style.display='none'" src="assets/blindside-poster.jpg"/>
-<div class="film-details" id="film">
-<dl class="detail-list">
-<div class="detail-row"><dt>Genre</dt><dd>Psychological drama</dd></div>
-<div class="detail-row"><dt>Runtime</dt><dd>125 minutes</dd></div>
-<div class="detail-row"><dt>Status</dt><dd>In private screenings. Not yet publicly released.</dd></div>
-<div class="detail-row"><dt>Starring</dt><dd>Segun Arinze, Tomi Ojo, Eyin(n)a Nwigwe, Bankole Olamilekan, Cheque</dd></div>
-<div class="detail-row"><dt>Director</dt><dd>Surulere Boy</dd></div>
-<div class="detail-row"><dt>Production</dt><dd>Emi Akin Production. Produced by Chiamaka Ibochu and Ike Kelechi.</dd></div>
-</dl>
-<div class="film-description">
-<p>Blindside is a psychological drama about the moment a person decides to believe. It looks at the emotional and behavioural tactics scammers rely on, and the circumstances that leave ordinary people exposed to them.</p>
-<p>Through the stories of three individuals who fall victim to scams, the film opens up conversations about fraud, vulnerability, and the human experiences behind deception. It is made to prompt reflection rather than offer easy answers.</p>
-<a class="btn" href="#request">Request a screening <span>→</span></a>
-</div>
-</div>
-</div>
-</section>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#film">Explore The Film</a><a href="#reach">Our Reach</a>
+      </div>
+      <a class="nav-logo" href="#home">BLINDSIDE</a>
+      <div class="nav-actions"><a href="#donate">Support Us</a><a class="btn btn-light" href="#request">Request a screening</a></div>
+    </nav>
+  </header>
 
-<section class="section" id="reach">
-<div class="container reach-grid">
-<div><span class="eyebrow">Our reach</span><h2 class="section-title">From local communities to global conversations.</h2><p class="lead">Through the stories of three individuals who fall victim to scams, the film opens up conversations about fraud, vulnerability, and the human experiences behind deception. It is made to prompt reflection rather than offer easy answers.</p>
-<div class="map-card">
-<!-- Optional: add your exact Nigeria map artwork at assets/nigeria-map.png -->
-<img alt="Map of Nigeria showing screening locations" onerror="this.style.display='none'; this.nextElementSibling.style.display='none'" src="assets/nigeria-map.png"/>
-<div class="map-fallback"><strong>NIGERIA SCREENING LOCATIONS</strong><div class="map-markers"><span>● Lagos</span><span>● Ibadan</span><span>● Abuja</span><span>● Jos</span></div></div>
-</div>
-</div>
-<div class="reach-copy">
-<div class="lagos-card"><span class="eyebrow">2 screenings held</span><h3>Lagos</h3><p>– Tarkwa Bay Island<br/>– Lekki</p></div>
-<span class="eyebrow">Beyond Nigeria</span>
-<ul class="planned-list">
-<li><strong>Manchester, United Kingdom</strong><small>First screening</small></li>
-<li><strong>Ghana</strong><small>Planned</small></li>
-<li><strong>Benin</strong><small>Planned</small></li>
-<li><strong>Senegal</strong><small>Planned</small></li>
-<li><strong>Uganda</strong><small>Planned</small></li>
-</ul>
-<p>Where next? More communities across Nigeria’s six geopolitical zones, then West Africa, the rest of the continent and international audiences. Planned destinations are intentions, not confirmed screenings.</p>
-</div>
-</div>
-</section>
-<section class="section updates" id="updates">
-<div class="container">
-<div class="updates-head"><div><span class="eyebrow">News &amp; stories</span><h2 class="section-title">Screening highlights.</h2></div><a class="eyebrow" href="#request">All updates ↗</a></div>
-<div class="updates-grid">
-<article class="update-card"><img alt="Blindside screening in Manchester" src="assets/blindside-poster.jpg"/><span class="eyebrow">Screening · Manchester, UK · 20th June, 2026</span><h3>Where it began: the first official screening</h3><p>Blindside held its first official screening in Manchester, United Kingdom.</p></article>
-<article class="update-card"><img alt="Blindside community screening" src="assets/blindside-poster.jpg"/><span class="eyebrow">Screening · Tarkwa Bay Island, Lagos · 20th March, 2026</span><h3>An island community screening</h3><p>The film travelled to Tarkwa Bay Island for a community screening and conversations.</p></article>
-<article class="update-card"><img alt="Blindside media conversation" src="assets/blindside-poster.jpg"/><span class="eyebrow">Media · 10th January, 2026</span><h3>On air: radio and television conversations</h3><p>Blindside’s message has travelled beyond screenings through publications, radio and television collaborations.</p></article>
-</div>
-</div>
-</section>
+  <main>
+    <section class="hero" id="home">
+      <!-- Replace assets/blindside-poster.jpg with the original Figma hero/poster image. -->
+      <img class="hero-image" src="assets/blindside-poster.jpg" alt="Blindside film poster featuring the principal cast" onerror="this.style.display='none'">
+      <button class="play-trailer" id="trailerButton"><span class="play-dot">▶</span>Play Trailer</button>
+      <div class="container hero-content">
+        <div>
+          <span class="hero-kicker">In private screenings · Not yet publicly released</span>
+          <h1>Fraud is more than a crime. It’s a <span>human story.</span></h1>
+          <div class="hero-actions"><a class="btn btn-light" href="#request">Request a screening</a><a class="btn btn-gold" href="#film">Explore the film <span>→</span></a></div>
+        </div>
+        <div class="hero-side">
+          <p>Blindside is a 125-minute Nigerian psychological drama exploring fraud, trust, and the psychology of deception. Beyond the screen, it is building an awareness movement focused on education, prevention, and changing how we understand fraud.</p>
+        </div>
+      </div>
+    </section>
 
-<section class="donate" id="donate">
-<div class="container donate-grid">
-<div><span class="eyebrow">Support the movement</span><h2 class="section-title">Help take the conversation further.</h2><p class="lead">Your support helps Blindside bring its message to more people through screenings, awareness activities and collaborations.</p>
-<div class="donate-tabs">
-<button class="donate-tab active" data-kind="individual"><strong>Individual donation</strong>A one-time contribution online.</button>
-<button class="donate-tab" data-kind="corporate"><strong>Corporate sponsorship</strong>Sponsor screenings or awareness work.</button>
-<button class="donate-tab" data-kind="grants"><strong>Grants and institutional funding</strong>For foundations and international organisations.</button>
-<button class="donate-tab" data-kind="inkind"><strong>In-kind support</strong>Venues, equipment, transport, media, services.</button>
-</div>
-</div>
-<div class="donate-panel">
-<div id="donationHeading"><h3>Make a one-time contribution</h3></div>
-<div class="currency"><button class="active" data-currency="NGN">NGN ₦</button><button data-currency="USD">USD $</button><button data-currency="GBP">GBP £</button></div>
-<div class="amounts">
-<button class="amount active" data-amount="10000">₦10,000</button><button class="amount" data-amount="25000">₦25,000</button><button class="amount" data-amount="50000">₦50,000</button><button class="amount" data-amount="100000">₦100,000</button><button class="amount" data-amount="200000">₦200,000</button>
-</div>
-<div class="field"><label for="customAmount">Or enter another amount</label><input id="customAmount" min="1" placeholder="₦ Enter amount" type="number"/></div>
-<div class="donate-submit"><button class="btn" id="donateButton">Continue to secure payment <span>→</span></button></div>
-<p class="support-note">Payment processing is not connected yet. Connect your approved payment provider (for example, Paystack) before accepting live contributions.</p>
-</div>
-</div>
-</section>
-<section class="section request" id="request">
-<div class="container request-grid">
-<div><span class="eyebrow">Bring Blindside to your community</span><h2 class="section-title">Bring Blindside to your community.</h2><p class="lead">Interested in hosting a screening? Tell us about your community, organisation or audience. The Blindside team will review your request and follow up to discuss next steps.</p></div>
-<form class="request-form" id="screeningForm">
-<div class="field"><label for="fullName">Full name</label><input id="fullName" name="fullName" placeholder="Enter full name" required=""/></div>
-<div class="field"><label for="organisation">Organisation or community</label><input id="organisation" name="organisation" placeholder="Enter organisation / community name" required=""/></div>
-<div class="field"><label for="email">Email address</label><input id="email" name="email" placeholder="name@example.com" required="" type="email"/></div>
-<div class="field"><label for="phone">Phone number</label><input id="phone" name="phone" placeholder="+234" required="" type="tel"/></div>
-<div class="field"><label for="country">Country</label><select id="country" name="country" required=""><option value="">Select a country</option><option>Nigeria</option><option>Ghana</option><option>United Kingdom</option><option>Benin</option><option>Other</option></select></div>
-<div class="field"><label for="state">State or region (optional)</label><input id="state" name="state" placeholder="Select a state"/></div>
-<div class="field"><label for="city">City</label><input id="city" name="city" placeholder="Enter city" required=""/></div>
-<div class="field"><label for="screeningType">Type of screening</label><select id="screeningType" name="screeningType" required=""><option value="">Select a type</option><option>Community screening</option><option>School / university</option><option>Corporate screening</option><option>Private screening</option><option>Other</option></select></div>
-<div class="field"><label for="audience">Estimated audience size</label><select id="audience" name="audience" required=""><option value="">Select a range</option><option>Under 50</option><option>50–100</option><option>101–250</option><option>251–500</option><option>500+</option></select></div>
-<div class="field"><label for="date">Preferred date (optional)</label><input id="date" name="date" type="date"/></div>
-<div class="field"><label for="venue">Venue availability</label><select id="venue" name="venue" required=""><option value="">Select an option</option><option>Venue available</option><option>Venue needed</option><option>Not sure yet</option></select></div>
-<div class="field"><label>Will you need funding or logistical support?</label><div class="radio-line"><label><input name="support" type="radio" value="Yes"/> Yes</label><label><input name="support" type="radio" value="No"/> No</label><label><input name="support" type="radio" value="Unsure"/> Unsure</label></div></div>
-<div class="field full"><label for="additional">Additional information (optional)</label><textarea id="additional" name="additional" placeholder="Who is the audience? Anything we should know?"></textarea></div>
-<div class="request-bottom"><p>All fields are required unless marked optional. We use your details only to respond to this request.</p><button class="btn" type="submit">Send request <span>→</span></button></div>
-</form>
-</div>
-</section>
-<section class="partners" id="partners">
-<div class="container partners-grid">
-<div><span class="eyebrow">Partnerships</span><h2>Let’s work together to expand awareness.</h2><p>We’re building a network of organisations committed to fraud awareness and prevention. Confirmed partners will be listed here.</p><a class="btn" href="mailto:hello@blindside.movie?subject=Blindside%20partnership">Explore partnership</a></div>
-<div><table class="partner-table"><thead><tr><th>Who we’d like to work with</th><th>How we can work together</th></tr></thead><tbody>
-<tr><td>Fintech &amp; digital payments</td><td>Digital safety awareness</td></tr><tr><td>Banks &amp; financial institutions</td><td>Customer protection</td></tr><tr><td>Foundations &amp; international organisations</td><td>Grants &amp; programmes</td></tr><tr><td>Schools, universities &amp; communities</td><td>Screenings &amp; workshops</td></tr><tr><td>Media houses</td><td>Reach &amp; amplification</td></tr>
-</tbody></table></div>
-</div>
-</section>
-<section class="movement">
-<div class="container">
-<div class="movement-head"><span class="eyebrow">Beyond the screen</span><h2 class="section-title">Beyond the screen, a movement.</h2><p>Blindside uses film and storytelling to help people understand how scams work, recognise manipulation, and make safer decisions.</p></div>
-<div class="movement-grid">
-<article class="movement-item"><div class="symbol">◎</div><h3>Understand the psychology</h3><p>The emotional, behavioural and psychological tactics that make anyone vulnerable to a scam.</p></article>
-<article class="movement-item"><div class="symbol">◇</div><h3>Recognise and prevent</h3><p>Spot the warning signs, question what feels off, and make safer decisions before it is too late.</p></article>
-<article class="movement-item"><div class="symbol">▤</div><h3>Change the conversation</h3><p>Challenge stereotypes, humanise victims’ experiences, and open better-informed discussions about fraud.</p></article>
-</div>
-</div>
-</section><section class="section">
-<div class="container"><span class="eyebrow">The road ahead</span><h2 class="section-title" style="margin-bottom:35px">What we’re doing now,<br/>and what comes next.</h2>
-<div class="next-list">
-<div class="next-row"><h3>Private and community screenings</h3><p>We continue to organise private screenings and want to bring the film to more communities, organisations and institutions.</p><a class="btn btn-light" href="#request">Request a screening</a></div>
-<div class="next-row"><h3>Film festival submissions</h3><p>We are exploring opportunities to submit Blindside to international festivals and reach wider audiences.</p><a class="btn btn-light" href="mailto:hello@blindside.movie?subject=Festival%20and%20industry%20enquiry">Festival and industry enquiries</a></div>
-<div class="next-row"><h3>Distribution and streaming</h3><p>We intend to explore acquisition and distribution with streaming platforms and other relevant distributors.</p><a class="btn btn-light" href="mailto:hello@blindside.movie?subject=Distribution%20enquiry">Distribution enquiries</a></div>
-<div class="next-row"><h3>Funding and strategic partnerships</h3><p>We are seeking financial and institutional support from fintech and technology companies, foundations, international organisations, corporate sponsors and individual donors to expand screenings and awareness work.</p><a class="btn" href="#partners">Partner with us</a></div>
-</div>
-</div>
-</section></main>
-<footer>
-<div class="container">
-<div class="footer-main">
-<div><h2>Awareness should<br/>not end when the<br/><span>credits roll.</span></h2><div class="footer-logo">BLINDSIDE</div><p>A Nigerian film and fraud awareness movement using storytelling to help people recognise and protect themselves from deception.</p><a href="mailto:hello@blindside.movie" style="font-size:10px">hello@blindside.movie</a></div>
-<div class="footer-col"><h4>ENGAGE</h4><a href="#request">Screening requests</a><a href="#partners">Partnerships &amp; sponsorship</a><a href="#donate">Funding &amp; grants</a><a href="#donate">Festivals &amp; distribution</a></div>
-<div class="footer-col"><h4>FOLLOW</h4><a href="#">Instagram</a><a href="#">X (Twitter)</a><a href="#">YouTube</a><a href="#">TikTok</a></div>
-<div class="footer-col"><h4>LEGAL</h4><a href="#">Privacy policy</a><a href="#">Terms of use</a><a href="#">Contribution terms</a></div>
-</div>
-<div class="copyright">© <span id="year"></span> BLINDSIDE. All rights reserved.</div>
-</div>
-</footer>
-<button aria-label="Back to top" class="back-top" id="backTop">↑</button>
-<div class="toast" id="toast" role="status"></div>
-<div class="cookie" id="cookieBanner"><span>This website uses cookies, pixel tags, and local storage for performance, personalization, and marketing purposes. Only essential cookies are turned on by default. <a href="#">Cookie settings</a></span><div class="cookie-actions"><button id="rejectCookies">Do not allow cookies</button><button class="accept" id="acceptCookies">Allow all cookies</button><button aria-label="Close cookie notice" id="closeCookies">×</button></div></div>
-<script>
+    <section class="stats" id="impact">
+      <div class="container">
+        <div class="stats-top"><div><span class="eyebrow">Our impact</span><h2 class="section-title">Small rooms. Real conversations.</h2></div><span class="eyebrow">Figures as of October 2026</span></div>
+        <div class="stats-grid">
+          <div class="stat"><strong>7+</strong><h3>Screenings held</h3><p>Private and community screenings in Nigeria and the United Kingdom.</p></div>
+          <div class="stat"><strong>10k</strong><h3>People reached through screenings and media</h3><p>Approximate. Includes screenings, publications, radio and television collaborations.</p></div>
+          <div class="stat"><strong>4</strong><h3>Cities reached in Nigeria</h3><p>Abuja · Jos · Lagos · Ibadan</p></div>
+          <div class="stat"><strong>50+</strong><h3>Organisations engaged</h3><p>Organisations engaged or reached through screenings and outreach.</p></div>
+        </div>
+        <img class="poster-wide" src="assets/blindside-poster.jpg" alt="Blindside official film poster" onerror="this.style.display='none'">
+        <div class="film-details" id="film">
+          <dl class="detail-list">
+            <div class="detail-row"><dt>Genre</dt><dd>Psychological drama</dd></div>
+            <div class="detail-row"><dt>Runtime</dt><dd>125 minutes</dd></div>
+            <div class="detail-row"><dt>Status</dt><dd>In private screenings. Not yet publicly released.</dd></div>
+            <div class="detail-row"><dt>Starring</dt><dd>Segun Arinze, Tomi Ojo, Eyin(n)a Nwigwe, Bankole Olamilekan, Cheque</dd></div>
+            <div class="detail-row"><dt>Director</dt><dd>Surulere Boy</dd></div>
+            <div class="detail-row"><dt>Production</dt><dd>Emi Akin Production. Produced by Chiamaka Ibochu and Ike Kelechi.</dd></div>
+          </dl>
+          <div class="film-description">
+            <p>Blindside is a psychological drama about the moment a person decides to believe. It looks at the emotional and behavioural tactics scammers rely on, and the circumstances that leave ordinary people exposed to them.</p>
+            <p>Through the stories of three individuals who fall victim to scams, the film opens up conversations about fraud, vulnerability, and the human experiences behind deception. It is made to prompt reflection rather than offer easy answers.</p>
+            <a class="btn" href="#request">Request a screening <span>→</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="movement">
+      <div class="container">
+        <div class="movement-head"><span class="eyebrow">Beyond the screen</span><h2 class="section-title">Beyond the screen, a movement.</h2><p>Blindside uses film and storytelling to help people understand how scams work, recognise manipulation, and make safer decisions.</p></div>
+        <div class="movement-grid">
+          <article class="movement-item"><div class="symbol">◎</div><h3>Understand the psychology</h3><p>The emotional, behavioural and psychological tactics that make anyone vulnerable to a scam.</p></article>
+          <article class="movement-item"><div class="symbol">◇</div><h3>Recognise and prevent</h3><p>Spot the warning signs, question what feels off, and make safer decisions before it is too late.</p></article>
+          <article class="movement-item"><div class="symbol">▤</div><h3>Change the conversation</h3><p>Challenge stereotypes, humanise victims’ experiences, and open better-informed discussions about fraud.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="reach">
+      <div class="container reach-grid">
+        <div><span class="eyebrow">Our reach</span><h2 class="section-title">From local communities to global conversations.</h2><p class="lead">Through the stories of three individuals who fall victim to scams, the film opens up conversations about fraud, vulnerability, and the human experiences behind deception. It is made to prompt reflection rather than offer easy answers.</p>
+          <div class="map-card">
+            <!-- Optional: add your exact Nigeria map artwork at assets/nigeria-map.png -->
+            <img src="assets/nigeria-map.png" alt="Map of Nigeria showing screening locations" onerror="this.style.display='none'">
+            <div class="map-fallback"><strong>NIGERIA SCREENING LOCATIONS</strong><div class="map-markers"><span>● Lagos</span><span>● Ibadan</span><span>● Abuja</span><span>● Jos</span></div></div>
+          </div>
+        </div>
+        <div class="reach-copy">
+          <div class="lagos-card"><span class="eyebrow">2 screenings held</span><h3>Lagos</h3><p>– Tarkwa Bay Island<br>– Lekki</p></div>
+          <span class="eyebrow">Beyond Nigeria</span>
+          <ul class="planned-list">
+            <li><strong>Manchester, United Kingdom</strong><small>First screening</small></li>
+            <li><strong>Ghana</strong><small>Planned</small></li>
+            <li><strong>Benin</strong><small>Planned</small></li>
+            <li><strong>Senegal</strong><small>Planned</small></li>
+            <li><strong>Uganda</strong><small>Planned</small></li>
+          </ul>
+          <p>Where next? More communities across Nigeria’s six geopolitical zones, then West Africa, the rest of the continent and international audiences. Planned destinations are intentions, not confirmed screenings.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section updates" id="updates">
+      <div class="container">
+        <div class="updates-head"><div><span class="eyebrow">News & stories</span><h2 class="section-title">Screening highlights.</h2></div><a class="eyebrow" href="#request">All updates ↗</a></div>
+        <div class="updates-grid">
+          <article class="update-card"><img src="assets/blindside-poster.jpg" alt="Blindside screening in Manchester"><span class="eyebrow">Screening · Manchester, UK · 20th June, 2026</span><h3>Where it began: the first official screening</h3><p>Blindside held its first official screening in Manchester, United Kingdom.</p></article>
+          <article class="update-card"><img src="assets/blindside-poster.jpg" alt="Blindside community screening"><span class="eyebrow">Screening · Tarkwa Bay Island, Lagos · 20th March, 2026</span><h3>An island community screening</h3><p>The film travelled to Tarkwa Bay Island for a community screening and conversations.</p></article>
+          <article class="update-card"><img src="assets/blindside-poster.jpg" alt="Blindside media conversation"><span class="eyebrow">Media · 10th January, 2026</span><h3>On air: radio and television conversations</h3><p>Blindside’s message has travelled beyond screenings through publications, radio and television collaborations.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container"><span class="eyebrow">The road ahead</span><h2 class="section-title" style="margin-bottom:35px">What we’re doing now,<br>and what comes next.</h2>
+        <div class="next-list">
+          <div class="next-row"><h3>Private and community screenings</h3><p>We continue to organise private screenings and want to bring the film to more communities, organisations and institutions.</p><a class="btn btn-light" href="#request">Request a screening</a></div>
+          <div class="next-row"><h3>Film festival submissions</h3><p>We are exploring opportunities to submit Blindside to international festivals and reach wider audiences.</p><a class="btn btn-light" href="mailto:hello@blindside.movie?subject=Festival%20and%20industry%20enquiry">Festival and industry enquiries</a></div>
+          <div class="next-row"><h3>Distribution and streaming</h3><p>We intend to explore acquisition and distribution with streaming platforms and other relevant distributors.</p><a class="btn btn-light" href="mailto:hello@blindside.movie?subject=Distribution%20enquiry">Distribution enquiries</a></div>
+          <div class="next-row"><h3>Funding and strategic partnerships</h3><p>We are seeking financial and institutional support from fintech and technology companies, foundations, international organisations, corporate sponsors and individual donors to expand screenings and awareness work.</p><a class="btn" href="#partners">Partner with us</a></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="donate" id="donate">
+      <div class="container donate-grid">
+        <div><span class="eyebrow">Support the movement</span><h2 class="section-title">Help take the conversation further.</h2><p class="lead">Your support helps Blindside bring its message to more people through screenings, awareness activities and collaborations.</p>
+          <div class="donate-tabs">
+            <button class="donate-tab active" data-kind="individual"><strong>Individual donation</strong>A one-time contribution online.</button>
+            <button class="donate-tab" data-kind="corporate"><strong>Corporate sponsorship</strong>Sponsor screenings or awareness work.</button>
+            <button class="donate-tab" data-kind="grants"><strong>Grants and institutional funding</strong>For foundations and international organisations.</button>
+            <button class="donate-tab" data-kind="inkind"><strong>In-kind support</strong>Venues, equipment, transport, media, services.</button>
+          </div>
+        </div>
+        <div class="donate-panel">
+          <div id="donationHeading"><h3>Make a one-time contribution</h3></div>
+          <div class="currency"><button class="active" data-currency="NGN">NGN ₦</button><button data-currency="USD">USD $</button><button data-currency="GBP">GBP £</button></div>
+          <div class="amounts">
+            <button class="amount active" data-amount="10000">₦10,000</button><button class="amount" data-amount="25000">₦25,000</button><button class="amount" data-amount="50000">₦50,000</button><button class="amount" data-amount="100000">₦100,000</button><button class="amount" data-amount="200000">₦200,000</button>
+          </div>
+          <div class="field"><label for="customAmount">Or enter another amount</label><input id="customAmount" type="number" min="1" placeholder="₦ Enter amount"></div>
+          <div class="donate-submit"><button class="btn" id="donateButton">Continue to secure payment <span>→</span></button></div>
+          <p class="support-note">Payment processing is not connected yet. Connect your approved payment provider (for example, Paystack) before accepting live contributions.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section request" id="request">
+      <div class="container request-grid">
+        <div><span class="eyebrow">Bring Blindside to your community</span><h2 class="section-title">Bring Blindside to your community.</h2><p class="lead">Interested in hosting a screening? Tell us about your community, organisation or audience. The Blindside team will review your request and follow up to discuss next steps.</p></div>
+        <form class="request-form" id="screeningForm">
+          <div class="field"><label for="fullName">Full name</label><input id="fullName" name="fullName" required placeholder="Enter full name"></div>
+          <div class="field"><label for="organisation">Organisation or community</label><input id="organisation" name="organisation" required placeholder="Enter organisation / community name"></div>
+          <div class="field"><label for="email">Email address</label><input id="email" name="email" type="email" required placeholder="name@example.com"></div>
+          <div class="field"><label for="phone">Phone number</label><input id="phone" name="phone" type="tel" required placeholder="+234"></div>
+          <div class="field"><label for="country">Country</label><select id="country" name="country" required><option value="">Select a country</option><option>Nigeria</option><option>Ghana</option><option>United Kingdom</option><option>Benin</option><option>Other</option></select></div>
+          <div class="field"><label for="state">State or region (optional)</label><input id="state" name="state" placeholder="Select a state"></div>
+          <div class="field"><label for="city">City</label><input id="city" name="city" required placeholder="Enter city"></div>
+          <div class="field"><label for="screeningType">Type of screening</label><select id="screeningType" name="screeningType" required><option value="">Select a type</option><option>Community screening</option><option>School / university</option><option>Corporate screening</option><option>Private screening</option><option>Other</option></select></div>
+          <div class="field"><label for="audience">Estimated audience size</label><select id="audience" name="audience" required><option value="">Select a range</option><option>Under 50</option><option>50–100</option><option>101–250</option><option>251–500</option><option>500+</option></select></div>
+          <div class="field"><label for="date">Preferred date (optional)</label><input id="date" name="date" type="date"></div>
+          <div class="field"><label for="venue">Venue availability</label><select id="venue" name="venue" required><option value="">Select an option</option><option>Venue available</option><option>Venue needed</option><option>Not sure yet</option></select></div>
+          <div class="field"><label>Will you need funding or logistical support?</label><div class="radio-line"><label><input type="radio" name="support" value="Yes"> Yes</label><label><input type="radio" name="support" value="No"> No</label><label><input type="radio" name="support" value="Unsure"> Unsure</label></div></div>
+          <div class="field full"><label for="additional">Additional information (optional)</label><textarea id="additional" name="additional" placeholder="Who is the audience? Anything we should know?"></textarea></div>
+          <div class="request-bottom"><p>All fields are required unless marked optional. We use your details only to respond to this request.</p><button class="btn" type="submit">Send request <span>→</span></button></div>
+        </form>
+      </div>
+    </section>
+
+    <section class="partners" id="partners">
+      <div class="container partners-grid">
+        <div><span class="eyebrow">Partnerships</span><h2>Let’s work together to expand awareness.</h2><p>We’re building a network of organisations committed to fraud awareness and prevention. Confirmed partners will be listed here.</p><a class="btn" href="mailto:hello@blindside.movie?subject=Blindside%20partnership">Explore partnership</a></div>
+        <div><table class="partner-table"><thead><tr><th>Who we’d like to work with</th><th>How we can work together</th></tr></thead><tbody>
+          <tr><td>Fintech & digital payments</td><td>Digital safety awareness</td></tr><tr><td>Banks & financial institutions</td><td>Customer protection</td></tr><tr><td>Foundations & international organisations</td><td>Grants & programmes</td></tr><tr><td>Schools, universities & communities</td><td>Screenings & workshops</td></tr><tr><td>Media houses</td><td>Reach & amplification</td></tr>
+        </tbody></table></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-main">
+        <div><h2>Awareness should<br>not end when the<br><span>credits roll.</span></h2><div class="footer-logo">BLINDSIDE</div><p>A Nigerian film and fraud awareness movement using storytelling to help people recognise and protect themselves from deception.</p><a href="mailto:hello@blindside.movie" style="font-size:10px">hello@blindside.movie</a></div>
+        <div class="footer-col"><h4>ENGAGE</h4><a href="#request">Screening requests</a><a href="#partners">Partnerships & sponsorship</a><a href="#donate">Funding & grants</a><a href="#donate">Festivals & distribution</a></div>
+        <div class="footer-col"><h4>FOLLOW</h4><a href="#">Instagram</a><a href="#">X (Twitter)</a><a href="#">YouTube</a><a href="#">TikTok</a></div>
+        <div class="footer-col"><h4>LEGAL</h4><a href="#">Privacy policy</a><a href="#">Terms of use</a><a href="#">Contribution terms</a></div>
+      </div>
+      <div class="copyright">© <span id="year"></span> BLINDSIDE. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <button class="back-top" id="backTop" aria-label="Back to top">↑</button>
+  <div class="toast" id="toast" role="status"></div>
+  <div class="cookie" id="cookieBanner"><span>This website uses cookies, pixel tags, and local storage for performance, personalization, and marketing purposes. Only essential cookies are turned on by default. <a href="#">Cookie settings</a></span><div class="cookie-actions"><button id="rejectCookies">Do not allow cookies</button><button class="accept" id="acceptCookies">Allow all cookies</button><button id="closeCookies" aria-label="Close cookie notice">×</button></div></div>
+
+  <script>
     const $ = (selector, root=document) => root.querySelector(selector);
     const $$ = (selector, root=document) => [...root.querySelectorAll(selector)];
     const toast = (message) => {
