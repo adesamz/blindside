@@ -21,13 +21,15 @@ Built with Next.js 16 (App Router) + React 19 + TypeScript. Deploy target: Verce
 
 ## Design decisions agreed with Paul (keep these)
 
+- Three layouts: phone (≤600px), tablet portrait (601–800px), desktop/tablet landscape (801px+).
+  Upright tall tablets (801–1100px, portrait orientation) get a taller poster so there's no empty band.
 - No hamburger menu. All header items always visible.
-  - Desktop: links left, BLINDSIDE centred, Support Us + Request a screening right.
-  - Mobile (≤800px): row 1 = BLINDSIDE left + Request a screening right; thin full-width divider; row 2 = Explore The Film / Our Reach / Support Us spread evenly.
+  - Desktop and tablet (601px+): one row — links left, BLINDSIDE centred, Support Us + Request a screening right.
+  - Phone (≤600px): row 1 = BLINDSIDE left + Request a screening right; thin full-width divider; row 2 = Explore The Film / Our Reach / Support Us spread evenly.
 - BLINDSIDE wordmark in Cinzel 700, compact letter-spacing (~.05em), 27px desktop / 22px mobile. Footer logo matches.
   Note: `.nav a` sets 10px on all nav links, so logo rules must use `.nav .nav-logo` to win.
 - Hero: full poster visible (all three cast) at the top, fading into a blurred copy of itself (`.hero-backdrop`); headline block sits low in the hero.
-  Mobile: poster strip under the header, text below it.
+  Phone and tablet portrait: poster strip under the header (175px phone, 300px tablet), text below it.
 - Play Trailer button sits near the top of the hero, clear of the text.
 
 ## Not wired up yet

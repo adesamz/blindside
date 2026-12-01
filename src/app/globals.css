@@ -256,6 +256,18 @@ footer{padding:65px 0 28px}
 @media(min-width:801px){.hero .hero-image{height:min(100%,calc(100vw / 3.1))}}
 .play-trailer{top:118px;bottom:auto}
 @media(max-width:800px){
+ /* Phone + tablet portrait: hero poster strip, text below */
+ .hero-content{padding-bottom:56px;padding-top:270px}
+ .hero .hero-image{top:100px;height:175px;object-fit:cover;object-position:center 30%;
+   -webkit-mask-image:linear-gradient(180deg,#000 75%,transparent);mask-image:linear-gradient(180deg,#000 75%,transparent)}
+ .play-trailer{top:118px;bottom:auto;left:19px}
+}
+@media(max-width:430px){
+ .nav-links a,.nav-actions a:not(.btn){font-size:10px}
+}
+
+/* ---------- Phone header (≤600px) ---------- */
+@media(max-width:600px){
  /* Row 1: logo left, Request a screening right. Row 2: the three links spread evenly. */
  .nav{display:grid;grid-template-columns:repeat(3,auto);justify-content:space-between;align-items:center;gap:12px;height:auto;padding:18px 0 14px}
  .nav::after{content:"";grid-column:1/-1;grid-row:2;height:1px;background:rgba(255,255,255,.22)}
@@ -266,12 +278,38 @@ footer{padding:65px 0 28px}
  .nav-links a:first-child{justify-self:start}
  .nav-links a:last-child{justify-self:center}
  .nav-actions a:not(.btn){justify-self:end}
- .hero-content{padding-bottom:56px;padding-top:270px}
- .hero .hero-image{top:100px;height:175px;object-fit:cover;object-position:center 30%;
-   -webkit-mask-image:linear-gradient(180deg,#000 75%,transparent);mask-image:linear-gradient(180deg,#000 75%,transparent)}
- .play-trailer{top:118px;bottom:auto;left:19px}
 }
 @media(max-width:430px){
  .nav .nav-logo{font-size:22px;letter-spacing:.04em}
- .nav-links a,.nav-actions a:not(.btn){font-size:10px}
+}
+
+/* ---------- Tablet portrait (601–800px) ---------- */
+@media(min-width:601px) and (max-width:800px){
+ /* One-row header like desktop: links left, logo centred, actions right */
+ .nav{display:flex;height:80px;padding:0}
+ .nav-links,.nav-links.open{display:flex;position:static;width:auto;background:none;padding:0;flex-direction:row;align-items:center;gap:22px}
+ .nav-actions{display:flex;gap:14px}
+ .nav a{font-size:11px}
+ .nav .nav-logo{position:absolute;left:50%;transform:translateX(-50%);margin:0;font-size:25px}
+ /* Bigger poster strip and roomier type */
+ .hero .hero-image{top:80px;height:300px;object-position:center 25%}
+ .hero-content{padding-top:390px;padding-bottom:64px}
+ .play-trailer{top:100px;left:max(19px,calc((100% - var(--max))/2))}
+ .hero h1{font-size:50px;max-width:620px}
+ .hero-side{max-width:520px;font-size:13px}
+ .hero-kicker{font-size:9px}
+}
+
+/* ---------- Tablet landscape / small laptop (801–1100px) ---------- */
+@media(min-width:801px) and (max-width:1100px){
+ .container{width:calc(100% - 64px)}
+ .nav-links{gap:20px}.nav-actions{gap:12px}
+ .nav .nav-logo{font-size:25px}
+ .hero-content{gap:40px}
+}
+/* Tall tablets in portrait (e.g. iPad Air/Pro upright): taller poster, no empty band */
+@media(min-width:801px) and (max-width:1100px) and (orientation:portrait){
+ .hero .hero-image{height:330px;object-fit:cover;object-position:center 20%}
+ .hero{height:auto;min-height:680px}
+ .hero-content{padding-bottom:80px}
 }
